@@ -6,7 +6,7 @@
 
 ## 下载安装
 
-前往本仓库右侧 **[Releases](https://github.com/linzida1688/DmAlarm/releases)** 下载最新正式版安装包 **`到梦抢号闹钟-v1.6.0.apk`**（约 1 MB，纯原生 Kotlin 构建，兼容 Android 7.0 及以上系统，安装即用）。
+前往本仓库右侧 **[Releases](https://github.com/linzida1688/DmAlarm/releases)** 下载最新正式版安装包 **`DmAlarm-v1.6.0.apk`**（约 1 MB，纯原生 Kotlin 构建，兼容 Android 7.0 及以上系统，安装即用）。
 
 > 如果这个工具帮到了你，欢迎在右上角点一颗 **Star ⭐** 支持一下！
 
