@@ -1,0 +1,23 @@
+# 安装包、历史版本与签名私钥（绝不上传至源码仓库）
+*.apk
+*.aab
+*.ap_
+*.jks
+*.keystore
+keystore.properties
+历史版本/
+
+# Gradle & Android Studio 缓存
+.gradle/
+**/build/
+local.properties
+.idea/
+*.iml
+*.hprof
+captures/
+.cxx/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
